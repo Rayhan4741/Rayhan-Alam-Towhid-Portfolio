@@ -5,8 +5,6 @@ import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import Skills from '../components/Skills';
-import Education from '../components/Education';
-import Experience from '../components/Experience';
 import Projects from '../components/Projects';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
@@ -31,13 +29,7 @@ export default function HomePage() {
         {/* Section 6: Skills (Graphical format, categorized) */}
         <Skills />
 
-        {/* Section 7: Educational Qualification (Above HSC & HSC details) */}
-        <Education />
-
-        {/* Section 8: Work Experience (Professional career timeline) */}
-        <Experience />
-
-        {/* Section 9: Featured Projects (Card format with View More / Details buttons) */}
+        {/* Section 7: Featured Projects (Card format with View More / Details buttons) */}
         <Projects />
 
         {/* Section 10: Contact Information (Email, Direct Message Form) */}

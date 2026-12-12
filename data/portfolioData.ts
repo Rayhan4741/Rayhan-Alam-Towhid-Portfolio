@@ -12,11 +12,11 @@ export const portfolioData: PortfolioData = {
     ],
     avatarUrl: "/profile.jpg",
     tagline: "Driven Computer Science student and aspiring Software Engineer dedicated to solving complex challenges and building scalable, impactful applications.",
-    shortBio: "BSc in CSE student at BAIUST (CGPA: 3.36). Champion of BAIUST CSE Fest 2025 and Top 10 Finalist at Technovation 2025 National Hackathon.",
+    shortBio: "BSc in CSE student at BAIUST. Champion of BAIUST CSE Fest 2025 and Top 10 Finalist at Technovation 2025 National Hackathon.",
     location: "Cumilla, Bangladesh (Available Worldwide for Remote & Onsite)",
     email: "rayhanalamtowhid@gmail.com",
     status: "Available for New Opportunities",
-    resumeDownloadPath: "/resume.html",
+    resumeDownloadPath: "/Rayhan_Alam_Towhid_Resume.pdf",
   },
 
   socialLinks: [
@@ -47,8 +47,8 @@ export const portfolioData: PortfolioData = {
   ],
 
   about: {
-    summary: "Driven Computer Science student and aspiring Software Engineer with a strong foundation in algorithms, C/C++, JavaScript, Node.js, and databases. Proven experience in competitive programming, high-pressure hackathons, and full-stack product development.",
-    journey: "My journey in computer science began with algorithmic problem solving and writing clean, structured code in C, C++, and Python. Progressing through coursework and self-directed engineering, I discovered my deep passion for web architectures, scalable backend services, and modern JavaScript environments like Node.js and Next.js. I've actively put my skills to the test in high-pressure competitive environments—winning Champion at the 2025 BAIUST CSE Fest and placing as a Top 10 Finalist in the prestigious Technovation 2025 National Hackathon. Today, I continue to build robust full-stack applications and collaborate with international engineering teams.",
+    summary: "Driven Computer Science student and aspiring Software Engineer with a strong foundation in algorithms, C/C++, JavaScript, Node.js, and databases. Strong background in competitive programming, high-pressure hackathons, and full-stack product development.",
+    journey: "My journey in computer science began with algorithmic problem solving and writing clean, structured code in C, C++, and Python. Progressing through coursework and self-directed engineering, I discovered my deep passion for web architectures, scalable backend services, and modern JavaScript environments like Node.js and Next.js. I've actively put my skills to the test in high-pressure competitive environments—winning Champion at the 2025 BAIUST CSE Fest and placing as a Top 10 Finalist in the prestigious Technovation 2025 National Hackathon. Today, I continue to build robust full-stack applications and explore modern cloud technologies.",
     workEnjoyed: "I enjoy building scalable backend architectures, designing optimized database schemas (MongoDB, MySQL, PostgreSQL), and crafting snappy, accessible web frontends with Next.js and TailwindCSS. From writing concurrency-safe RESTful APIs to containerizing services with Docker and deploying to Vercel and Netlify, I love seeing ideas turn into reliable digital products.",
     hobbies: [
       {
@@ -74,8 +74,8 @@ export const portfolioData: PortfolioData = {
     ],
     personality: [
       "Curious Problem Solver: Methodical approach to isolating algorithmic bottlenecks and architecting clean solutions.",
-      "Adaptable & Resilient: Proven ability to deliver in fast-paced hackathons and international client engagements.",
-      "Collaborative Leadership: Experienced leading team discussions, organizing coding meetups, and sharing knowledge.",
+      "Adaptable & Resilient: Proven ability to deliver in fast-paced hackathons and collaborative team projects.",
+      "Collaborative Leadership: Active in leading team discussions, organizing coding meetups, and sharing knowledge.",
       "Lifelong Learner: Constantly upgrading capabilities in emerging cloud patterns, AI tooling, and systems programming."
     ]
   },
@@ -111,65 +111,9 @@ export const portfolioData: PortfolioData = {
     ]
   },
 
-  education: [
-    {
-      degree: "BSc in Computer Science and Engineering (BSc in CSE)",
-      institution: "Bangladesh Army International University of Science and Technology (BAIUST)",
-      location: "Cumilla, Bangladesh",
-      period: "Apr 2024 – Mar 2028",
-      grade: "Current CGPA: 3.70 / 4.00",
-      status: "Undergraduate Student",
-      highlights: [
-        "Champion - 2025: BAIUST CSE Fest, Comilla, BD",
-        "Top 10 Finalist - 2025: Technovation 2025 National Hackathon, Dhaka, BD",
-        "Core Coursework: Algorithms & Data Structures, C/C++ Systems, Object-Oriented Analysis, Database Systems (SQL), Operating Systems, Software Engineering, Discrete Mathematics",
-        "Active leader and member of the University Computer Club"
-      ]
-    },
-    {
-      degree: "Higher Secondary Certificate (HSC)",
-      institution: "Cumilla Victoria Government College",
-      location: "Cumilla, Bangladesh",
-      period: "2018 - 2020",
-      grade: "GPA: 5.00 / 5.00 (Golden A+)",
-      status: "Completed",
-      highlights: [
-        "Science Group with specialized curriculum in Higher Mathematics and Physics",
-        "Participated in regional Math and Science competitions"
-      ]
-    }
-  ],
+  education: [],
 
-  experience: [
-    {
-      role: "Backend Developer",
-      company: "Client Contracts (International & Indian Engagement)",
-      employmentType: "Contract / Project-based",
-      period: "July 2025 – September 2025",
-      location: "Remote",
-      description: "Delivered multiple production-grade web backend projects, collaborating with clients internationally, including a short-term engagement with an Indian company.",
-      contributions: [
-        "Engineered scalable RESTful API endpoints and authentication services with Node.js and Express.",
-        "Integrated MongoDB and SQL database layers with optimized indexing, slashing API latency.",
-        "Collaborated remotely with international engineering teams and stakeholders in agile delivery sprints."
-      ],
-      technologies: ["Node.js", "Express.js", "MongoDB", "MySQL", "Docker", "Git", "REST APIs"]
-    },
-    {
-      role: "Mini Internship",
-      company: "Real-World Application Development Program",
-      employmentType: "Internship",
-      period: "2025 (4-Month Continuing)",
-      location: "Hybrid / Remote",
-      description: "Continuing a 4-month intensive internship focused on real-world application development using modern web technologies.",
-      contributions: [
-        "Developing responsive web applications with Next.js, React, and TailwindCSS.",
-        "Connecting frontend interfaces with Firebase and Node.js microservices.",
-        "Practicing industry-standard code reviews, CI/CD pipeline automation, and git branching models."
-      ],
-      technologies: ["Next.js", "React", "TailwindCSS", "Firebase", "Node.js", "Git"]
-    }
-  ],
+  experience: [],
 
   achievements: [
     {
@@ -187,6 +131,109 @@ export const portfolioData: PortfolioData = {
   ],
 
   projects: [
+    {
+      id: "virtual-queue",
+      name: "Virtual Queue - Smart Queue Management Platform",
+      tagline: "Real-time remote token and queue management SaaS platform for banks, hospitals, and public offices.",
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+      featured: true,
+      category: "Full Stack & Real-Time SaaS",
+      techStack: ["Next.js 15", "TypeScript", "TailwindCSS", "Express 5", "MongoDB", "Redis", "Socket.io"],
+      briefDescription: "A full-stack, real-time remote token and queue management platform built for banks, hospitals, and public offices with live Socket.IO tracking, kiosk displays, and multi-interface dashboards.",
+      liveLink: "https://virtual-queue-alpha.vercel.app/",
+      clientRepoLink: "https://github.com/Rayhan4741/Virtual-Queue",
+      overview: "Virtual Queue eliminates physical waiting lines by letting citizens and customers book remote queue tokens from anywhere. It features a Customer Web Application with live Socket.IO queue tracking and routing, plus dedicated interfaces for organizations, service counters, and kiosk displays.",
+      challenges: [
+        "Synchronizing live queue token positions and counter transitions across customer devices, kiosks, and staff dashboards in real time.",
+        "Calculating accurate wait-time estimates when service durations vary across different counters and organization types.",
+        "Supporting multi-interface workflows cleanly within a unified monorepo architecture."
+      ],
+      solutions: [
+        "Built event-driven Socket.IO channels backed by Redis and MongoDB for instant token status updates across all connected clients.",
+        "Implemented Exponential Moving Average (EMA) wait-time estimation to dynamically adapt to counter throughput.",
+        "Structured clean workspace separation between the Next.js App Router frontend and Express 5 backend API."
+      ],
+      futurePlans: [
+        "Add SMS and push notification alerts when a customer's token is next in line.",
+        "Introduce AI-based peak-hour demand forecasting for organization administrators.",
+        "Expand multilingual kiosk accessibility support."
+      ]
+    },
+    {
+      id: "salonbook",
+      name: "SalonBook - Luxury Salon Booking Platform",
+      tagline: "Modern web application for luxury salon treatment discovery, real-time appointment booking, and Stripe payments.",
+      image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
+      featured: true,
+      category: "Full Stack & Booking",
+      techStack: ["Next.js 14", "React", "TypeScript", "TailwindCSS", "Better Auth", "Axios"],
+      briefDescription: "A high-aesthetic web application for salon treatment discovery, real-time appointment scheduling, and verified Stripe Checkout payments built for clientele and salon administrators.",
+      liveLink: "https://salon-book-client-kappa.vercel.app",
+      clientRepoLink: "https://github.com/Rayhan4741/SalonBook-Client",
+      overview: "SalonBook streamlines luxury wellness and salon reservations with an intuitive treatment catalog, stylist and time-slot selection, secure authentication via Better Auth, and integrated Stripe Checkout payment verification.",
+      challenges: [
+        "Handling secure session management and role-based access between salon customers and administrators.",
+        "Keeping booking availability consistent between the client UI and backend server."
+      ],
+      solutions: [
+        "Integrated Better Auth with typed API clients via Axios for reliable session and role verification.",
+        "Designed modular Next.js 14 App Router pages with instant toast feedback and responsive TailwindCSS layouts."
+      ],
+      futurePlans: [
+        "Add automated appointment reminders and calendar sync.",
+        "Introduce loyalty points and membership tier packages."
+      ]
+    },
+    {
+      id: "agri-bangla",
+      name: "AgriBangla (কৃষিবাংলা) - Smart Farming Assistant",
+      tagline: "Bangla-first MERN stack agricultural guidance app with Gemini AI crop diagnosis and market price tracking.",
+      image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
+      featured: true,
+      category: "AI & MERN Stack",
+      techStack: ["MongoDB", "Express.js", "React", "Node.js", "Google Gemini AI", "TypeScript"],
+      briefDescription: "A Bangla-first agricultural guidance web application for farmers in Bangladesh featuring Gemini-powered AI crop advice, leaf photo disease diagnosis, and TCB market price tracking.",
+      liveLink: "https://github.com/Rayhan4741/Agri-Bangla",
+      clientRepoLink: "https://github.com/Rayhan4741/Agri-Bangla",
+      overview: "AgriBangla empowers farmers in Bangladesh with accessible, Bangla-first digital tools. It includes কৃষকবন্ধু AI grounded in an agricultural knowledge base with streaming Bangla replies, Gemini Vision leaf photo diagnosis, and up-to-date TCB market prices.",
+      challenges: [
+        "Grounding AI agricultural responses in verified local knowledge so farmers receive accurate, actionable guidance in Bangla.",
+        "Processing leaf photos reliably to suggest possible crop diseases and field checks."
+      ],
+      solutions: [
+        "Integrated Google Gemini via the Express backend with knowledge-base grounding and numbered citations.",
+        "Built a vision-assisted diagnosis flow that returns up to three possible causes with practical field-check steps."
+      ],
+      futurePlans: [
+        "Add offline-first caching for rural areas with intermittent connectivity.",
+        "Integrate localized weather alerts and seasonal planting calendars."
+      ]
+    },
+    {
+      id: "fit-log",
+      name: "FitLog - Workout Library & Training Planner",
+      tagline: "Dark-themed gym companion for browsing exercises, building daily workout plans, and tracking weekly progress.",
+      image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80",
+      featured: false,
+      category: "Frontend & Web App",
+      techStack: ["Next.js 14", "React 18", "TypeScript", "TailwindCSS"],
+      briefDescription: "A fast, dark-mode gym companion where users browse an exercise library, inspect step-by-step lift instructions, and lock up to 5 lifts into their daily training plan.",
+      liveLink: "https://heroic-smakager-5d0de9.netlify.app/",
+      clientRepoLink: "https://github.com/Rayhan4741/fit-log",
+      overview: "FitLog provides lifters with a focused, distraction-free workout library. Users can browse a responsive 1/2/3-column grid fed from the FitLog API, view detailed exercise specs and instructions, and manage their daily plan and saved workouts.",
+      challenges: [
+        "Keeping workout selection and daily plan management snappy without cluttering the gym-floor UI.",
+        "Handling API loading states and detail-page navigation cleanly across mobile and desktop screens."
+      ],
+      solutions: [
+        "Built with Next.js 14 App Router and TypeScript for fast page transitions and predictable state management.",
+        "Designed a high-contrast dark interface with TailwindCSS and clear 5-lift daily plan caps."
+      ],
+      futurePlans: [
+        "Add personal record (PR) history charts and rest-timer notifications.",
+        "Support custom workout routine sharing."
+      ]
+    },
     {
       id: "studiospace",
       name: "StudioSpace - Creative Studio Booking Platform",
@@ -241,115 +288,6 @@ export const portfolioData: PortfolioData = {
         "Integrate SMS and WhatsApp alerts for significant price changes on tracked household staples.",
         "Develop AI predictive pricing models to forecast seasonal commodity inflation based on historical agricultural yield patterns.",
         "Add bilingual localized Bengali voice search for accessible queries by non-technical elder shoppers."
-      ]
-    },
-    {
-      id: "ecommerce-backend",
-      name: "Scalable E-Commerce Backend & Microservices",
-      tagline: "High-throughput microservices architecture with Node.js, Express, PostgreSQL/MySQL, and Redis caching.",
-      image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
-      featured: true,
-      category: "Backend & Systems",
-      techStack: ["Node.js", "Express.js", "PostgreSQL", "MySQL", "Redis", "Docker", "JWT Auth"],
-      briefDescription: "A robust microservices-based backend for a large-scale e-commerce platform built to handle high concurrency, atomic inventory reservations, and sub-15ms cached product responses.",
-      liveLink: "https://ecommerce-backend-demo.vercel.app",
-      clientRepoLink: "https://github.com/Rayhan4741",
-      overview: "Engineered to withstand flash-sale traffic spikes, this backend decouples order processing, product catalogs, and user identity into independent services. It features connection-pooled database queries, automated Redis caching with TTL invalidation, and comprehensive JWT security middleware.",
-      challenges: [
-        "Preventing inventory overselling race conditions when hundreds of shoppers simultaneously attempt to checkout the last available SKU.",
-        "Maintaining database response times under 20ms during sudden bursts of product search traffic.",
-        "Managing distributed transaction consistency between the order creation service and payment webhooks."
-      ],
-      solutions: [
-        "Implemented row-level locking within isolated database transactions to ensure strict ACID inventory guarantees.",
-        "Deployed a Redis cache-aside pattern with automated cache busting upon product catalog updates, slashing database read loads by 70%.",
-        "Constructed an idempotent webhook verification pipeline that cross-checks payment events before finalizing order ledger records."
-      ],
-      futurePlans: [
-        "Integrate Apache Kafka for asynchronous order event streaming between microservices.",
-        "Deploy containerized microservices to Kubernetes with horizontal pod autoscaling (HPA).",
-        "Add GraphQL federation to provide a unified data graph for web and mobile frontends."
-      ]
-    },
-    {
-      id: "realtime-chat",
-      name: "Real-Time Collaborative Chat & Messaging",
-      tagline: "Full-stack real-time messaging application with instant delivery, presence detection, and room channels.",
-      image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      featured: true,
-      category: "Full Stack & WebSockets",
-      techStack: ["React", "Next.js", "Node.js", "Socket.io", "MongoDB", "TailwindCSS", "JWT Auth"],
-      briefDescription: "A responsive real-time chat application featuring persistent room conversations, active user status, message read receipts, typing indicators, and instant notification dispatch.",
-      liveLink: "https://realtime-chat-rayhan.vercel.app",
-      clientRepoLink: "https://github.com/Rayhan4741",
-      overview: "Designed for seamless communication, this platform delivers sub-50ms message delivery using WebSockets over Socket.io. It supports private direct messaging, persistent group channels, offline message queues, and a clean, responsive dark-mode user interface.",
-      challenges: [
-        "Managing WebSocket reconnection state when users switch between mobile networks or experience intermittent packet drops.",
-        "Synchronizing unread message counts across multiple active tabs and devices for the same user.",
-        "Optimizing message history scrolling to prevent browser DOM lag when chat rooms exceed 5,000 messages."
-      ],
-      solutions: [
-        "Engineered an automated reconnect handshake with client-side message sequence buffers to prevent lost messages.",
-        "Integrated Redis pub/sub adapter with Socket.io rooms, enabling horizontal scaling across multiple Node.js instances.",
-        "Implemented virtualized infinite scrolling on the frontend to render only visible message items in the viewport."
-      ],
-      futurePlans: [
-        "Implement end-to-end encryption (E2EE) using the Signal Protocol for private direct messages.",
-        "Add peer-to-peer WebRTC voice and video calling directly inside chat channels.",
-        "Introduce AI-powered message translation and smart reply suggestions."
-      ]
-    },
-    {
-      id: "ai-task-manager",
-      name: "AI-Powered Task & Sprint Velocity Manager",
-      tagline: "Smart task prioritization tool leveraging AI to evaluate deadlines, complexity, and sprint velocity.",
-      image: "https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=1200&q=80",
-      featured: true,
-      category: "AI & Productivity",
-      techStack: ["Next.js 14", "Python", "FastAPI", "OpenAI / Gemini API", "MySQL", "TailwindCSS"],
-      briefDescription: "An intelligent project management tool that analyzes task descriptions, automatically estimates story points, identifies workflow bottlenecks, and assists in sprint prioritization.",
-      liveLink: "https://ai-taskmanager-rayhan.vercel.app",
-      clientRepoLink: "https://github.com/Rayhan4741",
-      overview: "This tool takes agile sprint planning to the next level by combining modern Kanban boards with AI assistance. It parses engineering issue descriptions, flags potential dependencies, estimates completion effort, and dynamically suggests optimal task assignments.",
-      challenges: [
-        "Ensuring low-latency streaming of AI analysis without blocking the main dashboard UI thread.",
-        "Designing an algorithm to resolve circular task dependencies before calculating critical path timelines.",
-        "Structuring a hybrid Next.js frontend with a high-performance Python FastAPI backend for AI model processing."
-      ],
-      solutions: [
-        "Implemented Server-Sent Events (SSE) streaming with Next.js edge runtime for real-time progressive AI task generation.",
-        "Constructed a directed acyclic graph (DAG) dependency validator with topological sorting in Python.",
-        "Built secure JWT-based microservice authentication between the Next.js API layer and FastAPI microservice."
-      ],
-      futurePlans: [
-        "Add bidirectional synchronization with GitHub Issues, Pull Requests, and Jira tickets.",
-        "Provide automated daily sprint summary digests via Slack and Discord webhooks.",
-        "Introduce predictive burndown charts based on historical team velocity data."
-      ]
-    },
-    {
-      id: "devsphere",
-      name: "DevSphere - Live Collaborative Developer Hub",
-      tagline: "Real-time collaborative code editor and pair-programming environment with instant execution simulation.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
-      featured: false,
-      category: "Cloud SaaS",
-      techStack: ["Next.js", "React", "Node.js", "Socket.io", "Monaco Editor", "TailwindCSS", "MongoDB"],
-      briefDescription: "A browser-based collaborative workspace that enables distributed developers to write code simultaneously with live multi-cursor tracking and syntax highlighting for 40+ languages.",
-      liveLink: "https://devsphere-workspace.vercel.app",
-      clientRepoLink: "https://github.com/Rayhan4741",
-      overview: "DevSphere provides remote developers with instant code pairing rooms without requiring local environment configuration. It features virtualized code rendering, sandboxed iframe previews, and real-time team presence.",
-      challenges: [
-        "Resolving concurrent typing conflicts when two developers edit identical lines of code simultaneously.",
-        "Preventing malicious JavaScript execution inside preview frames while enabling full DOM interactivity."
-      ],
-      solutions: [
-        "Applied Operational Transformation (OT) delta algorithms over Socket.io channels for conflict-free text synchronization.",
-        "Configured isolated sandbox iframes with strict CSP policies to block access to parent browser storage."
-      ],
-      futurePlans: [
-        "Add Docker-based cloud container execution for backend languages like C++, Python, and Go.",
-        "Incorporate integrated WebRTC audio rooms for real-time pair-programming huddles."
       ]
     }
   ]

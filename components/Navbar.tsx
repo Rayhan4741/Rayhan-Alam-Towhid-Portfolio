@@ -28,7 +28,7 @@ export default function Navbar({ onOpenResume }: NavbarProps) {
       setScrolled(window.scrollY > 40);
 
       if (isHomePage) {
-        const sections = ['hero', 'about', 'skills', 'education', 'experience', 'projects', 'contact'];
+        const sections = ['hero', 'about', 'skills', 'projects', 'contact'];
         const scrollPosition = window.scrollY + 200;
 
         for (const section of sections) {
@@ -52,8 +52,6 @@ export default function Navbar({ onOpenResume }: NavbarProps) {
   const navLinks = [
     { name: 'About', href: isHomePage ? '#about' : '/#about', id: 'about' },
     { name: 'Skills', href: isHomePage ? '#skills' : '/#skills', id: 'skills' },
-    { name: 'Education', href: isHomePage ? '#education' : '/#education', id: 'education' },
-    { name: 'Experience', href: isHomePage ? '#experience' : '/#experience', id: 'experience' },
     { name: 'Projects', href: isHomePage ? '#projects' : '/#projects', id: 'projects' },
     { name: 'Contact', href: isHomePage ? '#contact' : '/#contact', id: 'contact' },
   ];

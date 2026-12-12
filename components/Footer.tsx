@@ -59,8 +59,6 @@ export default function Footer() {
             <div className="flex flex-col space-y-1.5 text-sm text-slate-300">
               <Link href="/#about" className="hover:text-emerald-400 transition-colors">About Me</Link>
               <Link href="/#skills" className="hover:text-emerald-400 transition-colors">Technical Skills</Link>
-              <Link href="/#education" className="hover:text-emerald-400 transition-colors">Education</Link>
-              <Link href="/#experience" className="hover:text-emerald-400 transition-colors">Work Experience</Link>
               <Link href="/#projects" className="hover:text-emerald-400 transition-colors">Projects Showcase</Link>
             </div>
           </div>
