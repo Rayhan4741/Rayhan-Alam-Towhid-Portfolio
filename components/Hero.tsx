@@ -197,8 +197,8 @@ export default function Hero({ onOpenResume }: HeroProps) {
                 <div className="text-xs text-slate-400 mt-0.5">Live Projects</div>
               </div>
               <div className="p-3 rounded-xl bg-slate-900/60 border border-slate-800">
-                <div className="text-2xl font-black text-cyan-400 font-mono">3.70</div>
-                <div className="text-xs text-slate-400 mt-0.5">BAIUST CGPA</div>
+                <div className="text-2xl font-black text-cyan-400 font-mono">Top 10</div>
+                <div className="text-xs text-slate-400 mt-0.5">National Hackathon</div>
               </div>
               <div className="p-3 rounded-xl bg-slate-900/60 border border-slate-800">
                 <div className="text-2xl font-black text-emerald-400 font-mono">1st</div>
